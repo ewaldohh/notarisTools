@@ -1,0 +1,137 @@
+<customUI xmlns="http://schemas.microsoft.com/office/2009/07/customui">
+<ribbon startFromScratch="false">
+<tabs>
+	<tab id="WordNotarisTab" label="deedEditoR Pro" insertBeforeMso="TabHome">
+	<group id="groupWNHelp">
+
+<menu id="mnuHelp" label="Setting" size="large" image="set" > 
+<button id="btnRegionalSetting" label="Regional Setting" onAction="ShowRegionalSettings" />
+	<menuSeparator id="separator18"/>
+	<button id="btnPrinterSetting" label="Printer Setting" onAction="ShowPrinterSettings" />
+
+<menuSeparator id="separator30"/>
+
+	
+
+	
+	</menu>
+	</group>
+	<group id="groupWNFirst">
+<menu id="mnuWNFirst" label="Terbilang" size="large" image="text1" > 
+<button id="TerbilangRp" label="Terbilang Rupiah (Rp.)" onAction="TerbilangR" />
+	<menuSeparator id="separator31"/>
+	<button id="TerbilangDo" label="Terbilang Dollar (US$)" imageMso="dollar" onAction="TerbilangD" />
+	<menuSeparator id="separator33"/>
+	<button id="TerbilangPe" label="Terbilang Persen (%)" onAction="TerbilangP" />
+	<menuSeparator id="separator34"/>
+	<button id="TerbilangG" label="Terbilang Luas (m² )" onAction="TerbilangPs" />
+	<menuSeparator id="separator32"/>
+	<button id="TerbilangAg" label="Terbilang Angka" onAction="TerbilangA" />
+	<menuSeparator id="separator35"/>
+	<button id="TerbilangJm" label="Tanggal/Jam" onAction="TerbilangJ" />
+</menu>
+
+
+</group>
+	<group id="groupWNSix">
+
+<button id="btncal" image="cal6767" label="Hitung Saham" size="large" onAction="calcu" />
+	<separator id="mySeparator298" />
+<button id="btnppj" image="cal12345" label="Pajak JualBeli" size="large" onAction="ppj" />
+<separator id="mySeparator331" />
+<button id="btnpwr" image="call123456" label="Pajak Waris" size="large" onAction="pwr" />
+<separator id="mySeparator332" />
+<button id="btnphbh" image="calculll" label="Pajak Hibah" size="large" onAction="hbh" />
+</group>
+    <group id="groupWNSixx">
+<button id="btnF10" label="Format Akta" image="pages" size="large" onAction="MacroF10" />
+<separator id="mySeparator299" />
+<button id="btnF6" label="Blanko PPAT" image="fdr2" size="large" onAction="MacroF6" />
+	<separator id="mySeparator3" />
+	<button id="btnF7" label="Kop-Footer PPAT" image="fppat" size="large" onAction="MacroF7" />
+</group>
+	<group id="groupWNSeven">
+
+<splitButton id="splitBtnF2" size="large" >
+ 	<button id="btnF2x" image="rdash" label="Garis Datar" onAction="MacroF2" />
+	<menu id="mnuF2">
+  	<button id="btnF22" image="rdash" label="Garis Datar" onAction="MacroF2" />
+	<menuSeparator id="separator16"/>
+  	<button id="btnSHF22" image="eraserr" label="Hapus Garis Datar" onAction="MacroSHF2" />
+ 	
+	</menu>
+	</splitButton>
+	<separator id="mySeparator1" />
+      <splitButton id="splitBtnF3" size="large" >
+ 	<button id="btnF3x" image="rldash" label="Garis Tengah" onAction="MacroF3" />
+	<menu id="mnuF3">
+  	<button id="btnF32" image="rldash" label="Garis Tengah" onAction="MacroF3" />
+	<menuSeparator id="separator17"/>
+  	<button id="btnSHF3" image="eraserr" label="Hapus Garis Tengah" onAction="MacroSHF3" />
+ 	</menu>
+	</splitButton>
+	<separator id="mySeparator2" />	
+	<splitButton id="splitBtnF4" size="large" >
+ 	<button id="btnF4x" image="eraserr" label="Menu Hapus" onAction="MacroF4" />
+	<menu id="mnuF4">
+  	<button id="btnF41" image="eraserr" label="Hapus Garis Datar" onAction="MacroF41" />
+	<menuSeparator id="separator14"/>
+  	<button id="btnF42" image="eraserr" label="Hapus Garis Kiri" onAction="MacroF42" />
+	<menuSeparator id="separator19"/>
+<button id="btnF50" image="eraserr" label="Hapus Tutup Atas Bawah" onAction="MacroF50" />
+	<menuSeparator id="separator25"/>
+  	<button id="btnF43" image="eraserr" label="Hapus Garis Manual" onAction="MacroF43" />
+	<menuSeparator id="separator20"/>
+  	<button id="btnF44" image="eraserr" label="Hapus No Halaman" onAction="MacroF44" />
+	<menuSeparator id="separator21"/>
+  	<button id="btnF45" image="eraserr" label="Hapus Footer PPAT" onAction="MacroF45" />
+	<menuSeparator id="separator22"/>
+  	<button id="btnF46" image="eraserr" label="Hapus Kop PPAT" onAction="MacroF46" />
+	<menuSeparator id="separator23"/>
+  	<button id="btnF47" image="eraserr" label="Hapus Area Salinan PPAT" onAction="MacroF47" />
+	<menuSeparator id="separator24"/>
+  	<button id="btnF48" image="eraserr" label="Hapus Renvoi" onAction="MacroF48" />
+ 	</menu>
+	</splitButton>
+	</group>
+	<group id="groupWNSecond">
+	
+
+
+	<button id="btnF8" label="Area Renvoi" image="colom" size="large" onAction="MacroF8" />
+	</group>
+	<group id="groupWNThird">
+	
+
+	<button id="btnF11" label="Minuta Salinan" image="wizard2" size="large" onAction="MacroF11" />
+	<separator id="mySeparator6" />
+<button id="stampelbutton" image="resume" label="Sticker Stempel" size="large" onAction="stampel" />
+	<separator id="mySeparator297" />
+<button id="qrbutton" image="qr2" label="QR code" size="large" onAction="qrcode" />
+	<separator id="mySeparator2978" />
+	<button id="btnF12" label="Print Akta" image="print3" size="large" onAction="MacroF12" />									
+</group>
+	<group id="groupWNfour">
+
+<control idMso="FormatPainter" label="Format Painter" imageMso="FormatPainter" size="large" />	
+<button idMso="IndentIncreaseWord" label="Indent Increase" imageMso="IndentClassic" size="large" />	
+<button idMso="IndentDecreaseWord" label="Indent Decrease" imageMso="OutdentClassic" size="large" />				
+</group>
+	<group id="groupWNnine">
+<toggleButton idMso="FieldShading" label="Shade" imageMso="FieldShading" size="large" />					
+<button idMso="FormFieldReset" label="Hapus Sisip" imageMso="InkEraseMode" size="large"  />
+<toggleButton idMso="Lock" label="Kunci Sisip" imageMso="Lock" size="large" />
+<button idMso="FormControlEditBox" label="Sisip Kata" imageMso="FormControlEditBox" size="large" />
+<button id="btnHideSisip" label="Putihkan Sisip" imageMso="TextReflectionGallery" size="large" onAction="MacroHide" />	
+	
+</group>
+
+<group id="lalab">  
+<button id="labell" label="             Notaris dan PPAT             RATIH NOVIANTI,S.H.,M.Kn."
+size="large" />	
+</group>
+			
+</tab>
+</tabs>
+</ribbon>
+</customUI>
